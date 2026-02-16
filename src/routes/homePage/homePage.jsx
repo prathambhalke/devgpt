@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { TypeAnimation } from "react-type-animation";
 import "./homePage.css";
 
 export default function HomePage() {
@@ -6,11 +7,94 @@ export default function HomePage() {
     <div className="homepage">
       <section className="hero">
         <div className="hero-content">
-          <h1>Welcome to DevGPT</h1>
+          <h1>
+            <TypeAnimation
+              sequence={["Welcome to DevGPT", 1000]}
+              speed={50}
+              wrapper="span"
+            />
+          </h1>
           <p>Your AI-powered coding assistant for faster development</p>
           <Link to="/dashboard" className="cta-button">
             Get Started
           </Link>
+        </div>
+
+        <div className="hero-image">
+          <img src="/bot.png" alt="DevGPT Bot" className="bot-image" />
+        </div>
+      </section>
+
+      <section className="demo-section">
+        <h2>See DevGPT in Action</h2>
+        <div className="chat-demo">
+          <div className="chat-container">
+            <div
+              className="chat-message human"
+              style={{ animationDelay: "0s" }}
+            >
+              <div className="message-bubble">
+                How do I create a React component?
+              </div>
+            </div>
+            <div
+              className="chat-message bot"
+              style={{ animationDelay: "0.8s" }}
+            >
+              <div className="message-bubble">
+                <TypeAnimation
+                  sequence={[
+                    "Here's a simple React component:\n\nfunction MyComponent() {\n  return <div>Hello</div>\n}",
+                    4000,
+                  ]}
+                  speed={20}
+                  wrapper="span"
+                />
+              </div>
+            </div>
+            <div
+              className="chat-message human"
+              style={{ animationDelay: "6.5s" }}
+            >
+              <div className="message-bubble">How do I handle form inputs?</div>
+            </div>
+            <div
+              className="chat-message bot"
+              style={{ animationDelay: "7.3s" }}
+            >
+              <div className="message-bubble">
+                <TypeAnimation
+                  sequence={[
+                    "Use useState to manage form state:\n\nfunction Form() {\n  const [input, setInput] = useState('');\n  return <input value={input} onChange={(e) => setInput(e.target.value)} />\n}",
+                    4000,
+                  ]}
+                  speed={20}
+                  wrapper="span"
+                />
+              </div>
+            </div>
+            <div
+              className="chat-message human"
+              style={{ animationDelay: "13.8s" }}
+            >
+              <div className="message-bubble">What about API calls?</div>
+            </div>
+            <div
+              className="chat-message bot"
+              style={{ animationDelay: "14.6s" }}
+            >
+              <div className="message-bubble">
+                <TypeAnimation
+                  sequence={[
+                    "Use useEffect with fetch:\n\nuseEffect(() => {\n  fetch('/api/data')\n    .then(res => res.json())\n    .then(data => setData(data))\n}, [])",
+                    4000,
+                  ]}
+                  speed={20}
+                  wrapper="span"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
