@@ -1,1 +1,129 @@
 /* dashboardPage.css */
+.dashboardPage {
+  height: 90vh;
+  width: 100%;
+  background: #0f172a; /* dark navy */
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* ================= TEXT SECTION ================= */
+
+.texts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  margin-top: 60px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+}
+
+.logo h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ================= OPTIONS ================= */
+
+.options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.option {
+  background: #1e293b;
+  padding: 18px 24px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 220px;
+  justify-content: center;
+}
+
+.option img {
+  width: 24px;
+  height: 24px;
+}
+
+.option span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.option:hover {
+  background: #334155;
+  transform: translateY(-4px);
+}
+
+/* ================= FORM ================= */
+
+.formContainer {
+  width: 100%;
+  max-width: 750px;
+  margin-bottom: 40px;
+}
+
+form {
+  display: flex;
+  background: #1e293b;
+  border-radius: 50px;
+  overflow: hidden;
+  padding: 6px;
+}
+
+form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 14px 18px;
+  font-size: 15px;
+  color: white;
+}
+
+form input::placeholder {
+  color: #94a3b8;
+}
+
+form button {
+  background: #3b82f6;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form button img {
+  width: 18px;
+  height: 18px;
+}
+
+form button:hover {
+  background: #2563eb;
+}

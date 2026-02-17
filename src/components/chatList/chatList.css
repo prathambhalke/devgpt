@@ -1,0 +1,105 @@
+.chatList {
+  /* width: 260px; */
+  height: 90vh;
+  background-color: #0f172a;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 16px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* ================= TITLES ================= */
+
+.chatList .title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  margin: 18px 0 10px;
+}
+
+/* ================= LINKS ================= */
+
+.chatList a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+.chatList a:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+/* ================= RECENT LIST ================= */
+
+.List {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  /* max-height: 300px; */
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* Scrollbar Styling */
+.List::-webkit-scrollbar {
+  width: 4px;
+}
+
+.List::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+/* ================= DIVIDER ================= */
+
+.chatList hr {
+  border: none;
+  border-top: 1px solid #1e293b;
+  margin: 18px 0;
+}
+
+/* ================= UPGRADE SECTION ================= */
+
+.chatList > div:last-child {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #1e293b;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.chatList > div:last-child:hover {
+  background: #334155;
+}
+
+.chatList > div:last-child img {
+  width: 36px;
+  height: 36px;
+}
+
+.chatList > div:last-child div {
+  display: flex;
+  flex-direction: column;
+}
+
+.chatList > div:last-child span:first-child {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.chatList > div:last-child span:last-child {
+  font-size: 11px;
+  color: #94a3b8;
+}
